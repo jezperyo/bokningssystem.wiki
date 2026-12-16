@@ -3,8 +3,8 @@
 # **Syfte:** 
 Syftet är att skapa ett enkelt bokningssystem för frisersalongen Hårresande AB. Systemet ska kunna hjälpa til salonegen med att hålla reda på kunder, bokningar, behnadlingar och betalningar. Vi vill göra det lättare för salongen och minska problem som dubbelbokning och försvunna bokningar.
 
-# ## **Mål:**
-Målet är att utveckla ett fungerande bokningssystem där personalen kan registrera kunder,, väljer behandlingar och boka tider hos olika frisörer. Systemet ska ockxå förhindra dubbelbokningar och göra det möjlight att de dagens bokningar.
+# **Mål:**
+Målet är att utveckla ett fungerande bokningssystem där personalen kan registrera kunder, väljer behandlingar och boka tider hos olika frisörer. Systemet ska ockxå förhindra dubbelbokningar och göra det möjlight att de dagens bokningar.
 
 # **Målgrupp:**
 Vårt mål som grupp är att samarbeta och skapa ett fungerande bokninssystem för Hårresande AB. Vi har valt att arbeta med kanban metoden för att planera och organisera våra uppgifter. Vi ska använda GitHub projects för att se vad som behöves görad, vad vi arbetar med och vad som är klart. Vi vill fördela arbetet så att alla i gruppen får bidra och ta ansvar. Vi vill hjälpa varandra när problem uppdtår och fokuserar på de viktigaste funktionerna först.
