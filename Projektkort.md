@@ -5,10 +5,10 @@
 **Målgrupp:** ...
 
 ## MVP
-1.
-2.
-3.
-4.
+1.Registrera kunder - Kundens namn, telefonnummer och e-post ska registreras för vidare behandling.
+2.Boka utan dubbelbokning - Kunna se vem och när en kund är bokad hos vilken frisör och neka en dubbelbokning för samma frisör.
+3.Registrera betalning - Britt-Marie vill se tydligt om kunden har betalat eller inte.
+4.Se dagens bokningar - Britt-Marie vill slippa ringa kunder för att kontrollera bokningar och få en överblick över salongens arbete under dagen.
 
 ## Metod
 Kanban, eftersom ...
