@@ -21,7 +21,8 @@ Vi valde kanban metoden för den har en kontinuerligt földe. Vi har kort tid p�
 
 
 ## Definition of Done
-* Mergad via pull request
+* Granskad pull request.
+* Mergad via pull request.
 * Pipelinen är grön.
 * Acceptance criteria är uppfyllda.
 
