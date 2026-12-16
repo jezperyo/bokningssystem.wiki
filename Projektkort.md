@@ -1,0 +1,33 @@
+**Syfte:** ...
+
+**Mål:** ...
+
+**Målgrupp:** ...
+
+## MVP
+1.
+2.
+3.
+4.
+
+## Metod
+Kanban, eftersom ...
+
+## Roller
+* ...
+* ...
+* ...
+
+## Definition of Done
+* mergad via pull request, pipelinen är grön och acceptance criteria är uppfyllda
+* ...
+
+## Avgränsning
+...
+
+## Regler för flödet
+* WIP limit: 2 i Pågår och 2 i Granskas. Tavlan varnar när gränsen passeras, men det är vi som håller den.
+* Vi drar alltid den översta storyn i Redo.
+* Vi granskar det som ligger i Granskas innan vi drar en ny story.
+* Vi flyttar kortet när något händer, inte i efterhand.
+* ...
