@@ -4,19 +4,20 @@
 Syftet är att skapa ett enkelt bokningssystem för frisersalongen Hårresande AB. Systemet ska kunna hjälpa til salonegen med att hålla reda på kunder, bokningar, behnadlingar och betalningar. Vi vill göra det lättare för salongen och minska problem som dubbelbokning och försvunna bokningar.
 
 # ## **Mål:**
+Målet är att utveckla ett fungerande bokningssystem där personalen kan registrera kunder,, väljer behandlingar och boka tider hos olika frisörer. Systemet ska ockxå förhindra dubbelbokningar och göra det möjlight att de dagens bokningar.
 
-
-# **Målgrupp:** ...
+# **Målgrupp:**
+Vårt mål som grupp är att samarbeta och skapa ett fungerande bokninssystem för Hårresande AB. Vi har valt att arbeta med kanban metoden för att planera och organisera våra uppgifter. Vi ska använda GitHub projects för att se vad som behöves görad, vad vi arbetar med och vad som är klart. Vi vill fördela arbetet så att alla i gruppen får bidra och ta ansvar. Vi vill hjälpa varandra när problem uppdtår och fokuserar på de viktigaste funktionerna först.
 
 # MVP
- #### **1. Registrera kunder **- Kundens namn, telefonnummer och e-post ska registreras för vidare behandling.
+ #### 1. Registrera kunder - Kundens namn, telefonnummer och e-post ska registreras för vidare behandling.
  #### 2. Boka utan dubbelbokning - Kunna se vem och när en kund är bokad hos vilken frisör och neka en dubbelbokning för samma frisör.
  #### 3. Registrera betalning - Britt-Marie vill se tydligt om kunden har betalat eller inte.
  #### 4. Se dagens bokningar - Britt-Marie vill slippa ringa kunder för att kontrollera bokningar och få en överblick över salongens arbete under dagen.
 
 ## Metod
 ####Kanban
-Vi valde kanban metoden för den har en kontinuerligt földe
+Vi valde kanban metoden för den har en kontinuerligt földe. Vi har kort tid på oss och vill kunna arbeta med en uppgift i taget. Med kanban kan vi enkelt följa arbetet och ändra prioriteringar om det behövs. Vi kan också begränsa hur många uppgifter vi arbetar med samtidigt, så att vi fokuserar på att göra klart det vi har påbörjat med.
 
 
 ## Definition of Done
