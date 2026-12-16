@@ -11,17 +11,20 @@ Behoven kommer från kundcaset om Hårresande AB och det som Britt-Marie säger 
 | Kund | Att bokningen finns kvar | En bokning försvann ur kalendern, vilket gör så att kunden kommer till plats utan en bokad tid |
 
 ## Antaganden
-...
+- Kunden skiljs åt med telefon nummer, eftersom flera kunder kan ha samma namn och byta efternamn.
+- Varje behandling har ett fast tid och pris som Britt-Marie bestämmer.
+- En frisör kan bara ha en kund i taget.
+- Betalning med kort eller Swish registreras bara i systemet och tas inte emot på riktigt.
 
 ## Uppdelning
-...
+Vi delade upp området Bokningar i mindre user stories eftersom det är det största området och det som löser dubbelbokningarna.
 
-1.
-2.
-3.
-4.
+1. Se vilka tider som är lediga hos en frisör så att jag kan hitta en tid till kunden.
+2. Boka en kund på en ledig tid så att kunden får en tid.
+3. Systemet stoppar dubbelbokningar så att jag inte får två kunder samtidigt.
+4. Kunna avboka en tid så att tiden blir ledig igen.
 
-...
+Vi delade efter funktion, vilket gjorde så att varje story ger användaren något att se eller använda.
 
 ## Prioritering
 > ...
