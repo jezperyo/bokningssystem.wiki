@@ -10,7 +10,7 @@ Målet är att utveckla ett fungerande bokningssystem där personalen kan regist
 Vårt mål som grupp är att samarbeta och skapa ett fungerande bokninssystem för Hårresande AB. Vi har valt att arbeta med kanban metoden för att planera och organisera våra uppgifter. Vi ska använda GitHub projects för att se vad som behöves görad, vad vi arbetar med och vad som är klart. Vi vill fördela arbetet så att alla i gruppen får bidra och ta ansvar. Vi vill hjälpa varandra när problem uppdtår och fokuserar på de viktigaste funktionerna först.
 
 # MVP
-** #### 1. Registrera kunder **- Kundens namn, telefonnummer och e-post ska registreras för vidare behandling.
+ #### 1. Registrera kunder - Kundens namn, telefonnummer och e-post ska registreras för vidare behandling.
  #### 2. Boka utan dubbelbokning - Kunna se vem och när en kund är bokad hos vilken frisör och neka en dubbelbokning för samma frisör.
  #### 3. Registrera betalning - Britt-Marie vill se tydligt om kunden har betalat eller inte.
  #### 4. Se dagens bokningar - Britt-Marie vill slippa ringa kunder för att kontrollera bokningar och få en överblick över salongens arbete under dagen.
@@ -22,7 +22,7 @@ Vi valde kanban metoden för den har en kontinuerligt földe. Vi har kort tid p�
 
 ## Definition of Done
 * mergad via pull request, pipelinen är grön och acceptance criteria är uppfyllda
-* ...
+* 
 
 ## Avgränsning
 ...
