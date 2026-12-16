@@ -1,7 +1,7 @@
 
 ***
 # **Syfte:** 
-Syftet är att skapa ett enkelt bokningssystem för frisersalongen Hårresande AB. Systemet ska kunna hjälpa til salonegen med att hålla reda på kunder, bokningar, behnadlingar och betalningar. Vil vill göra det lättare för salongen och minska problem som dubbelbokning och försvunna bokningar.
+Syftet är att skapa ett enkelt bokningssystem för frisersalongen Hårresande AB. Systemet ska kunna hjälpa til salonegen med att hålla reda på kunder, bokningar, behnadlingar och betalningar. Vi vill göra det lättare för salongen och minska problem som dubbelbokning och försvunna bokningar.
 
 # ## **Mål:** ...
 
