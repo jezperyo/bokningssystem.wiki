@@ -14,7 +14,8 @@ Syftet är att skapa ett enkelt bokningssystem för frisersalongen Hårresande A
  #### 4. Se dagens bokningar - Britt-Marie vill slippa ringa kunder för att kontrollera bokningar och få en överblick över salongens arbete under dagen.
 
 ## Metod
-Kanban, eftersom ...
+####Kanban
+Vi valde kanban metoden för den har en kontinuerligt földe
 
 
 ## Definition of Done
