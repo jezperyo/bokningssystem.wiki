@@ -27,4 +27,4 @@ Vi delade upp området Bokningar i mindre user stories eftersom det är det stö
 Vi delade efter funktion, vilket gjorde så att varje story ger användaren något att se eller använda.
 
 ## Prioritering
-> ...
+> MVP:n är att registrera kunder, boka utan dubbelbokning, registrera betalning och se dagens bokningar, eftersom det är de problem som Britt-Marie har störst nytta av att få lösta först. Bokningar bygger på kunder och behandlingar, vilket gör så att det måste finnas innan resten fungerar. Betalning är med i MVP:n eftersom Britt-Marie säger att det viktigaste är att kunderna betalar. Sedan kommer avbokning och dagens intäkter. Självbokning för kunderna får vänta eftersom Britt-Marie själv säger att det kan vänta.
