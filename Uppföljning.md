@@ -10,7 +10,7 @@
 | MVP Markera bokning som betald (#4) | Klar |
 | MVP Visa dagens bokningar (#11) | Granskas |
 
-**Bra:** 
+**Bra:** Guppen bevisar att de kan jobba självständigt och samtidigt sammarbeta.
 
 **Här fastnade korten:** 
 
@@ -20,7 +20,7 @@
 ...
 
 **Förbättringen från retron:**
-- Vi skriver en kort rad i Teams varje dag och säger till innan vi tar ett kort.
+- Kommunikationen, Vi skriver en kort rad i Teams varje dag och säger till innan vi tar ett kort.
 - Vi stänger issues först när pull requesten är mergad.
 ...
 
