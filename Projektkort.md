@@ -17,7 +17,7 @@ Vårt mål som grupp är att samarbeta och skapa ett fungerande bokninssystem f�
 
 ## Metod
 #### Kanban
-Vi valde kanban metoden för den har en kontinuerligt földe. Vi har kort tid på oss och tycker sprintar kändes onödigt. Vi vill kunna arbeta med en uppgift i taget. Med kanban kan vi enkelt följa arbetet och ändra prioriteringar om det behövs. Vi kan också begränsa hur många uppgifter vi arbetar med samtidigt, så att vi fokuserar på att göra klart det vi har påbörjat med.
+Vi valde kanban metoden för den har en kontinuerligt földe. Vi har mycket kort tid på oss och tycker sprintar kändes onödigt. Vi vill kunna arbeta med en uppgift i taget. Med kanban kan vi enkelt följa arbetet och ändra prioriteringar om det behövs. Vi kan också begränsa hur många uppgifter vi arbetar med samtidigt, så att vi fokuserar på att göra klart det vi har påbörjat med.
 
 
 ## Definition of Done
