@@ -1,13 +1,13 @@
 
 ***
 # **Syfte:** 
-Syftet är att skapa ett enkelt bokningssystem för frisersalongen Hårresande AB. Systemet ska kunna hjälpa til salonegen med att hålla reda på kunder, bokningar, behnadlingar och betalningar. Vi vill göra det lättare för salongen och minska problem som dubbelbokning och försvunna bokningar.
+Syftet är att skapa ett enkelt bokningssystem för frisersalongen Hårresande AB. Systemet ska kunna hjälpa till salongen med att hålla reda på kunder, bokningar, behnadlingar och betalningar. Vi vill göra det lättare för salongen och minska problem som dubbelbokning och försvunna bokningar.
 
 # **Mål:**
-Målet är att utveckla ett fungerande bokningssystem där personalen kan registrera kunder, väljer behandlingar och boka tider hos olika frisörer. Systemet ska ockxå förhindra dubbelbokningar och göra det möjlight att de dagens bokningar.
+Målet är att utveckla ett fungerande bokningssystem där personalen kan registrera kunder, välja behandlingar och boka tider hos olika frisörer. Systemet ska också förhindra dubbelbokningar och göra det möjligt att se dagens bokningar.
 
 # **Målgrupp:**
-Vårt mål som grupp är att samarbeta och skapa ett fungerande bokninssystem för Hårresande AB. Vi har valt att arbeta med kanban metoden för att planera och organisera våra uppgifter. Vi ska använda GitHub projects för att se vad som behöves görad, vad vi arbetar med och vad som är klart. Vi vill fördela arbetet så att alla i gruppen får bidra och ta ansvar. Vi vill hjälpa varandra när problem uppdtår och fokuserar på de viktigaste funktionerna först.
+Vårt mål som grupp är att samarbeta och skapa ett fungerande bokninssystem för Hårresande AB. Vi har valt att arbeta med kanban metoden för att planera och organisera våra uppgifter. Vi ska använda GitHub Projects för att se vad som behövs göras, vad vi arbetar med och vad som är klart. Vi vill fördela arbetet så att alla i gruppen får bidra och ta ansvar. Vi vill hjälpa varandra när problem uppstår och fokuserar på de viktigaste funktionerna först.
 
 # MVP
  #### 1. Registrera kunder - Kundens namn, telefonnummer och e-post ska registreras för vidare behandling.
@@ -17,7 +17,7 @@ Vårt mål som grupp är att samarbeta och skapa ett fungerande bokninssystem f�
 
 ## Metod
 #### Kanban
-Vi valde kanban metoden för den har en kontinuerligt földe. Vi har kort tid på oss och vill kunna arbeta med en uppgift i taget. Med kanban kan vi enkelt följa arbetet och ändra prioriteringar om det behövs. Vi kan också begränsa hur många uppgifter vi arbetar med samtidigt, så att vi fokuserar på att göra klart det vi har påbörjat med.
+Vi valde kanban metoden för den har en kontinuerligt földe. Vi har kort tid på oss och tycker sprintar kändes onödigt. Vi vill kunna arbeta med en uppgift i taget. Med kanban kan vi enkelt följa arbetet och ändra prioriteringar om det behövs. Vi kan också begränsa hur många uppgifter vi arbetar med samtidigt, så att vi fokuserar på att göra klart det vi har påbörjat med.
 
 
 ## Definition of Done
