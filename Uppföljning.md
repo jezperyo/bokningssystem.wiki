@@ -22,6 +22,7 @@
 **Förbättringen från retron:**
 - Kommunikationen, Vi skriver en kort rad i Teams varje dag och säger till innan vi tar ett kort.
 - Vi stänger issues först när pull requesten är mergad.
+- Städa upp äldre branches vi inte använder längre, saker som är stängda.
 ...
 
 **Ändrade risker:**
