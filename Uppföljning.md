@@ -1,18 +1,40 @@
 # Avstämning mitt i projektet
 **Datum:** 17 november. Med: hela teamet.
 
-**Vad teamet ändrade:**
+## Läget just nu
 
+| Story | Status |
+| --- | --- |
+| Registrera kund (#1) | Klar |
+| Ingen dubbelbokning (#9) | Klar |
+| Markera bokning som betald (#4) | Klar |
+| Visa dagens bokningar (#11) | Granskas |
+
+**Bra:** 
+
+**Här fastnade korten:** 
+
+**Vad teamet ändrade:**
+- La till kort för dagens intäkter och för att kunden bokar själv (Britt-Maries önskemål).
+- Prioriterade MVP-korten som P1.
 ...
 
 **Förbättringen från retron:**
-
+- Vi skriver en kort rad i Teams varje dag och säger till innan vi tar ett kort.
+- Vi stänger issues först när pull requesten är mergad.
 ...
 
 **Ändrade risker:**
+- **Hinna klart MVP:n:** lägre risk, eftersom bara #11 återstår och är i granskas stadiet.
+- **Sjukdom:** Viktor var borta but he returned stronger than ever.
+- **Merge-konflikter:** hände en gång i `App.jsx` och löstes.
 ...
 
 ## Viktiga beslut
+| Datum | Beslut | Varför |
+| --- | --- | --- |
+| 17 dec | Kunden bokar själv får vänta | Britt-Marie säger att det inte är bråttom |
+| [datum] | [beslut] | [varför] |
 * ...
 * ...
 
