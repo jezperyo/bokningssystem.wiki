@@ -10,7 +10,7 @@
 | MVP Markera bokning som betald (#4) | Klar |
 | MVP Visa dagens bokningar (#11) | Granskas |
 
-**Bra:** Guppen bevisar att de kan jobba självständigt och samtidigt sammarbeta.
+**Bra:** Guppen bevisar att de kan jobba självständigt med eget initiativ och samtidigt sammarbeta. 
 
 **Här fastnade korten:** 
 
