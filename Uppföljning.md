@@ -17,6 +17,7 @@
 **Vad teamet ändrade:**
 - La till kort för dagens intäkter och för att kunden bokar själv (Britt-Maries önskemål).
 - Prioriterade MVP-korten som P1.
+- Ändrade WIP limit på pågår till 1 från 2.
 ...
 
 **Förbättringen från retron:**
