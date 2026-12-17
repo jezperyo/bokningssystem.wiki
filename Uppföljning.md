@@ -5,10 +5,10 @@
 
 | Story | Status |
 | --- | --- |
-| Registrera kund (#1) | Klar |
-| Ingen dubbelbokning (#9) | Klar |
-| Markera bokning som betald (#4) | Klar |
-| Visa dagens bokningar (#11) | Granskas |
+| MVP Registrera kund (#1) | Klar |
+| MVP Ingen dubbelbokning (#9) | Klar |
+| MVP Markera bokning som betald (#4) | Klar |
+| MVP Visa dagens bokningar (#11) | Granskas |
 
 **Bra:** 
 
