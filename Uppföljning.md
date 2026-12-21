@@ -1,5 +1,5 @@
 # Avstämning mitt i projektet
-**Datum:** 17 november. Med: hela teamet.
+**Datum:** 17 december. Med: hela teamet.
 
 ## Läget just nu
 
