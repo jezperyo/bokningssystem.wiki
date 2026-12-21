@@ -20,11 +20,6 @@ Britt-Marie (ägare), frisörerna Ronny, Kim och Laila som använder systemet i 
 #### Kanban
 Vi valde kanban metoden för den har en kontinuerligt földe. Vi har mycket kort tid på oss och tycker sprintar kändes onödigt. Vi vill kunna arbeta med en uppgift i taget. Med kanban kan vi enkelt följa arbetet och ändra prioriteringar om det behövs. Vi kan också begränsa hur många uppgifter vi arbetar med samtidigt, så att vi fokuserar på att göra klart det vi har påbörjat med.
 
-## Roller
-- Prioritetsägare (företräder Britt-Marie och äger prioriteringen): 
-- Flödesansvarig (håller i flödet och mötena): 
-- Alla i gruppen utvecklar, granskar pull requests och uppdaterar tavlan.
-
 ## Definition of Done
 * Granskad pull request.
 * Mergad via pull request.
