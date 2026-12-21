@@ -37,5 +37,4 @@ Vi valde kanban metoden för den har en kontinuerligt földe. Vi har mycket kort
 * Vi drar alltid den översta storyn i Redo.
 * Vi granskar det som ligger i Granskas innan vi drar en ny story.
 * Vi flyttar kortet när något händer, inte i efterhand.
-* ...
 ***
