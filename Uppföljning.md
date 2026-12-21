@@ -8,7 +8,7 @@
 | MVP Registrera kund (#1) | Klar |
 | MVP Ingen dubbelbokning (#9) | Klar |
 | MVP Markera bokning som betald (#4) | Klar |
-| MVP Visa dagens bokningar (#11) | Granskas |
+| MVP Visa dagens bokningar (#11) | Klar |
 
 **Bra:** Guppen bevisar att de kan jobba självständigt med eget initiativ och samtidigt sammarbeta. Arbetsflödet passar oss väldigt bra.
 
