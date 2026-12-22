@@ -5,4 +5,7 @@
 #### Vi valde rätt metod för vår grupp. Hade vi valt Scrum hade vi fått lägga mer tid på dokumnetation och vem ska göra vad. Vi kände inte att vi hade den tiden när vi hade endast någon vecka på oss att leverera ett demo till Britt-Marie. Scrum hade behövt bättre kommunikation och kommuniktionen var vår brist. Kanban tavlan gjorde det lättare att visualisera vad vi hade gjort och vad vi har kvar. Att se vart saker fastnade gör att vi kunde hjälpa varandra till leverans. Hade vi inte kört på kanban tavlan hade granskningen varit värre än det var, allt hade varit. Acceptence criterias gjorde att vi kunde leverar bra kvalite, vi innan bestämde vad som krävs för bli godkännt enligt vår definition of done.
 
 ## Hur väl leveransen mötte Britt-Maries behov:
+#### Britt-marie älskade vår överblick tyckte den bar snygg och lättanvändlig, som hon hade önskat i MVP'n om överblicken. Britt-marie hade små öskemål om tex kvitton som kunde hjälpa med bokföringen och en utveckling på överblicken som kunde markera betalningar redan från överblick.
+
 ## Hur ni använde AI som bollplank och stöd, och när en annan metod hade passat bättre:
+#### Vi använde det för att skriva kod så att vi kunde fokusera på det som var viktigt i uppgiften, att prova på en agil arbetsmetod i ett grupprojekt. Ai hjälpte oss att strukturera markdown texterna och även presentationen. En annan metod hade inte passat bättre, endast ifall vi hade behövt sprintar för att förstå varandra och bättra oss... Inplanerade övernsstämellser... eftersom vi kommunicerade dåligt kan bestämda sprints hjälpa.
