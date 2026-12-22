@@ -1,7 +1,7 @@
 | Risk | Sannolikhet | Påverkan | Förebyggande åtgärd | Uppföljning |
 | --- | --- | --- | --- | --- |
-| Vi hinner inte bli klara med MVP:n till slutdemon 22 december | Medel | Hög | Vi bygger stories i värdeordning och drar alltid den översta i "Redo". Vi håller WIP limit till 2 så att vi hinner bli klara innan vi börjar på något nytt. Det vi inte hinner visar vi i backloggen. | |
-| Någon i gruppen blir sjuk eller kan inte delta | Medel | Medel | Vi mobbprogrammerar eller granskar varandras pull requests så att fler än en person kan varje del av koden. Projektkortet visar alltid vem som jobbar med vad.| |
-| Merge-konflikter när flera ändrar samma fil | Hög | Medel | Pull requests är små och mergas till main ofta. Vi hämtar senaste main innan vi börjar på en ny story. | |
+| Vi hinner inte bli klara med MVP:n till slutdemon 22 december | Medel | Hög | Vi bygger stories i värdeordning och drar alltid den översta i "Redo". Vi håller WIP limit till 2 så att vi hinner bli klara innan vi börjar på något nytt. Det vi inte hinner visar vi i backloggen. | Hände inte. Vi hann, och MVP:n var klar redan 17 december. Efter det hann vi även bygga flera kort till före demon. |
+| Någon i gruppen blir sjuk eller kan inte delta | Medel | Medel | Vi mobbprogrammerar eller granskar varandras pull requests så att fler än en person kan varje del av koden. Projektkortet visar alltid vem som jobbar med vad. | Viktor var borta en period, men tack vare bra dokumentation var det lätt att jobba på distans. |
+| Merge-konflikter när flera ändrar samma fil | Hög | Medel | Pull requests är små och mergas till main ofta. Vi hämtar senaste main innan vi börjar på en ny story. | Hände en gång i `App.jsx` och löstes. Efter det höll vi pull requests små och hämtade senaste main innan vi började på en ny story. |
 
 Vi går igenom riskerna vid varje retro och skriver uppföljningen i tabellen.
