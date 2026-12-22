@@ -43,3 +43,20 @@
 * **Bra:** Arbetet var lätt att uppfölja, Viktor som var borta kunde förstå hela arbetet med endast GitHub dokumentation och tavlan. Knappt några konflikter, alla visste vad dem ska göra.
 * **Mindre bra:** ...
 * **Nästa gång:** ...
+
+**Datum:** 12/22
+**Med:** Zack, Viktor, Aya
+### Åtgärderna från halvtidsretron
+- Kommunikation: blev den av, och hjälpte den?: ja, det blev lite bättre men kan fortfarande utvecklas och bli bättre.
+
+### Plus: vad fungerade bra?
+- Arbetet funkade bra för att det var lätt att veta vad man skulle göra och hur.
+### Minus: vad kan bli bättre?
+- Kommunikationen kan bli bättre då det mest blev på teams eftersom vi bara har 2 lektioner i veckan på plats (när vi var på plats fungerade det väldigt bra)
+### Varför blev det så?
+- Folk arbetade olika tider så det kan ta tid att få svar på frågor. 
+### Hade en annan metod passat bättre?
+- nej, med den bristande kommunikationen och deadlinen var kanban den mest passande metoden.
+### Till nästa projekt
+En tydlig stark start gör att själva arbetet blir mycket lättare och flyter på då alla vet vad de behöver göra.
+Försöka ha bättre kommunikation när vi arbetar enskilt och inte på plats.
